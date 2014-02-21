@@ -2,8 +2,7 @@
 
 You are looking at the LaTeXML developer portal on GitHub. 
 
-## Contact
-[mailing list](http://lists.jacobs-university.de/mailman/listinfo/project-latexml)
+The main communication tools are the [mailing list](http://lists.jacobs-university.de/mailman/listinfo/project-latexml) and the [issue tracker](https://github.com/brucemiller/LaTeXML/issues). 
 
 ## LaTeXML Overview
 [LaTeXML](http://dlmf.nist.gov/LaTeXM) is a comprehensive LaTeX to XML converter written by Bruce Miller for the [DLMF project at NIST](http://dlmf.nist.gov). The LaTeXML distribution consists of 
