@@ -13,5 +13,10 @@ The main communication tools are the [mailing list](http://lists.jacobs-universi
 ## LaTeXML Development and Contributions
 Bruce Miller follows a relatively closed development model where he controls all aspects of the development and code of the master branch to ensure quality. As many aspects of the system are intricately intertwined, this is a sensible approach. 
 
+## LaTeXML Plugins
+We've begun to define (and refine) a Plugin architecture for LaTeXML which will allow
+you to more easily extend and enhance LaTeXML with new bindings, post-processing options,
+stylesheets and ultimately even new special-purpose post-processors.  See LaTeXMLPlugins.
+
 ## Applying LaTeXML to Large Corpora
 The [arXMLiv Project](http://arXMLiv.kwarc.info) at [Jacobs University](http://jacobs-university.de) uses LaTeXML to transform various large LaTeX corpora to XML maintains a [branch](https://github.com/KWARC/LaTeXML) with experimental features and a set of [experimental LaTeXML bindings](https://svn.kwarc.info/repos/arXMLiv/trunk/sty) that you can [contribute to](https://trac.kwarc.info/arXMLiv/wiki/contribute).
