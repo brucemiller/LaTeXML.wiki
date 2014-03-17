@@ -1,4 +1,3 @@
-# LaTeXML Plugins
 We have the rough beginnings of a Plugin architecture for LaTeXML. A Plugin can extend LaTeXML
 in various ways from simply defining a new binding for a (La)TeX package to more complex
 tasks such as converting LaTeX to DOC format.  They may be developed for special purposes
