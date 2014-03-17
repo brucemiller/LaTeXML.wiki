@@ -16,7 +16,7 @@ Bruce Miller follows a relatively closed development model where he controls all
 ## LaTeXML Plugins
 We've begun to define (and refine) a Plugin architecture for LaTeXML which will allow
 you to more easily extend and enhance LaTeXML with new bindings, post-processing options,
-stylesheets and ultimately even new special-purpose post-processors.  See LaTeXMLPlugins.
+stylesheets and ultimately even new special-purpose post-processors.  See LaTeXML-Plugins.
 
 ## Applying LaTeXML to Large Corpora
 The [arXMLiv Project](http://arXMLiv.kwarc.info) at [Jacobs University](http://jacobs-university.de) uses LaTeXML to transform various large LaTeX corpora to XML maintains a [branch](https://github.com/KWARC/LaTeXML) with experimental features and a set of [experimental LaTeXML bindings](https://svn.kwarc.info/repos/arXMLiv/trunk/sty) that you can [contribute to](https://trac.kwarc.info/arXMLiv/wiki/contribute).
