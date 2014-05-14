@@ -20,3 +20,7 @@ stylesheets and ultimately even new special-purpose post-processors.  See [[LaTe
 
 ## Applying LaTeXML to Large Corpora
 The [arXMLiv Project](http://arXMLiv.kwarc.info) at [Jacobs University](http://jacobs-university.de) uses LaTeXML to transform various large LaTeX corpora to XML maintains a [branch](https://github.com/KWARC/LaTeXML) with experimental features and a set of [experimental LaTeXML bindings](https://svn.kwarc.info/repos/arXMLiv/trunk/sty) that you can [contribute to](https://trac.kwarc.info/arXMLiv/wiki/contribute).
+
+## Integrating LaTeXML into TeX editors
+
+Many [TeX editors](https://en.wikipedia.org/wiki/Comparison_of_TeX_editors) have an integrated preview or export option. [This page](https://github.com/brucemiller/LaTeXML/wiki/Integrating-LaTeXML-into-TeX-editors) explains how to configure them in order to use LaTeXML as a TeX processing engine.
