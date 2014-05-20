@@ -34,6 +34,8 @@ Now, in TeXworks go to Edit → Preference → Typesetting. In Processing Tools,
 
 These modes will then appear in the drop-down menu of the main toolbar. You can now generate HTML5 and EPUB3 files by selecting the new corresponding LaTeXML mode and clicking on the green "Typeset" button.
 
-Note: LaTeXML does not have non-zero exit status code when a parsing error happens. If you wish to see the result of LaTeXML in the console ouput, you can add a line "exit 1" (Linux/Mac) or "EXIT 1" (Windows) at then end of the script files.
+Note: LaTeXML does not have non-zero exit status code when a parsing error happens. If you wish to see the result of LaTeXML in the console ouput, you can add a line "exit 1" (Linux/Mac) at then end of the script files.
 
 # LyX
+
+TODO - https://github.com/brucemiller/LaTeXML/issues/487
