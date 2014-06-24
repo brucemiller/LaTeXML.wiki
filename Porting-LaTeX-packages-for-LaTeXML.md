@@ -4,6 +4,7 @@ Below's a list of the most commonly missing bindings from arXiv, via CorTeX.
 It should be updated once reliable statistics become available.)
 
 ```
+---             Papers     %
 xy              17384   2.02
 psfrag          15548   1.81
 fancyhdr        7786    0.91
