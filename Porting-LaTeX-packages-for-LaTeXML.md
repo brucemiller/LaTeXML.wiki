@@ -25,8 +25,8 @@ eepic         |  2919  |  0.34 |[ctan](http://get-software.net/macros/latex/cont
 xypic         |  2781  |  0.32 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/generic/diagrams/xypic/doc/xyrefer.pdf)||-
 apjfonts      |  2682  |  0.31 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/apjfonts.sty)||-
 espcrc2       |  2386  |  0.28 |[ctan (hty)](http://ctan.math.washington.edu/tex-archive/support/hypertex/tanmoy/espcrc2.hty)||-
-mathtools     |  2277  |  0.27 |[ctan](http://get-software.net/macros/latex/contrib/mh/mathtools.pdf)|| Under development
-esint         |  2104  |  0.24 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/contrib/esint/esint.pdf)||-
+mathtools     |  2277  |  0.27 |[ctan](http://get-software.net/macros/latex/contrib/mh/mathtools.pdf)|| [Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/mathtools.sty.ltxml)
+esint         |  2104  |  0.24 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/contrib/esint/esint.pdf)|| [Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/esint.sty.ltxml)
 srcltx        |  1997  |  0.23 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/srcltx/srcltx.pdf)||-
 axodraw       |  1826  |  0.21 |[ctan](http://ctan.sharelatex.com/tex-archive/graphics/axodraw/axodraw.pdf)||-
 algorithm2e   |  1705  |  0.20 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/algorithm2e/doc/algorithm2e.pdf)||-
