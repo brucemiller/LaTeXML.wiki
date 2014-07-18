@@ -15,7 +15,7 @@ subfig        |  5340  |  0.62 |[ctan](http://ctan.math.utah.edu/ctan/tex-archiv
 algorithmic (algorithmicx?)   |  5188  |  0.60 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/algorithmicx/algorithmicx.pdf)||-
 stmaryrd      |  5174  |  0.60 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/fonts/stmaryrd/stmaryrd.pdf)||[Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/stmaryrd.sty.ltxml)
 amsgen        |  5163  |  0.60 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/required/amslatex/math/amsgen.pdf)||-
-ifthen        |  4144  |  0.48 |[ctan (dtx)](http://mirror.hmc.edu/ctan/macros/latex/base/ifthen.dtx)||-
+ifthen        |  4144  |  0.48 |[ctan](http://texdoc.net/texmf-dist/doc/latex/base/ifthen.pdf)||-
 epic          |  3777  |  0.44 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)||-
 slashed       |  3667  |  0.43 |[ctan (sty)](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/carlisle/slashed.sty)||-
 tcilatex      |  3561  |  0.41 |[ctan (?)](http://ctan.mirrors.hoobly.com/macros/latex/contrib/sciwordconv/README)||-
