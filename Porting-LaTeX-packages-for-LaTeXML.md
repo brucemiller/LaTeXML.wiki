@@ -9,13 +9,13 @@ Name          | Papers |  %    | Link to Docs | Difficulty | Status
 --------------|--------|:-----:|:------------:|------------|:------:
 xy            |  17384 |  2.02 |?||-
 psfrag        |  15548 |  1.81 |[ctan](http://mirrors.rit.edu/CTAN/macros/latex/contrib/psfrag/pfgguide.pdf)||-
-fancyhdr      |  7786  |  0.91 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/fancyhdr/fancyhdr.pdf)||[Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/fancyhdr.sty.ltxml)
+fancyhdr      |  7786  |  0.91 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/fancyhdr/fancyhdr.pdf)||done
 algorithm (algorithms?)    |  5638  |  0.66 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/algorithms/algorithms.pdf)||-
 subfig        |  5340  |  0.62 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/subfig/subfig.pdf)||-
 algorithmic (algorithmicx?)   |  5188  |  0.60 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/algorithmicx/algorithmicx.pdf)||-
 stmaryrd      |  5174  |  0.60 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/fonts/stmaryrd/stmaryrd.pdf)||[Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/stmaryrd.sty.ltxml)
 amsgen        |  5163  |  0.60 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/required/amslatex/math/amsgen.pdf)||-
-ifthen        |  4144  |  0.48 |[ctan](http://texdoc.net/texmf-dist/doc/latex/base/ifthen.pdf)||[Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/ifthen.sty.ltxml)
+ifthen        |  4144  |  0.48 |[ctan](http://texdoc.net/texmf-dist/doc/latex/base/ifthen.pdf)||done
 epic          |  3777  |  0.44 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)||-
 slashed       |  3667  |  0.43 |[ctan (sty)](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/carlisle/slashed.sty)||-
 tcilatex      |  3561  |  0.41 |[ctan (?)](http://ctan.mirrors.hoobly.com/macros/latex/contrib/sciwordconv/README)||-
