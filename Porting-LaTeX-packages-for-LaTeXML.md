@@ -30,7 +30,7 @@ esint         |  2104  |  0.24 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/c
 srcltx        |  1997  |  0.23 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/srcltx/srcltx.pdf)||-
 axodraw       |  1826  |  0.21 |[ctan](http://ctan.sharelatex.com/tex-archive/graphics/axodraw/axodraw.pdf)||-
 algorithm2e   |  1705  |  0.20 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/algorithm2e/doc/algorithm2e.pdf)||-
-relsize       |  1696  |  0.20 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/relsize/relsize-doc.pdf)||-
+relsize       |  1696  |  0.20 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/relsize/relsize-doc.pdf)|| Done
 newpasp       |  1695  |  0.20 |[iac](http://www.iac.es/proyecto/sattail/latex/newpaspman.pdf)||-
 soul          |  1664  |  0.19 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/soul/soul.pdf)||-
 colordvi      |  1627  |  0.19 |[ctan (tex)](http://www.ctan.org/tex-archive/systems/knuth/local/lib/colordvi.tex)||-
