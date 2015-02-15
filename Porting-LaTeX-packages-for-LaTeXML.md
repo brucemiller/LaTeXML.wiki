@@ -54,7 +54,7 @@ slashbox      |  947   |  0.11 |[ctan (sty)](http://mirrors.ctan.org/macros/late
 psfig         |  944   |  0.11 |[ctan (man)](http://mirrors.ctan.org/graphics/psfig/doc/psfig.man)||-
 overpic       |  929   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/overpic/overpic-readme.pdf)||-
 newlfont      |  928   |  0.11 |[hmc (sty)](http://mirror.hmc.edu/ctan/macros/latex/unpacked/newlfont.sty)||-
-t1enc         |  927   |  0.11 |[ctan (sty)](http://www.ctan.org/tex-archive/macros/latex/unpacked/t1enc.sty)||-
+t1enc         |  927   |  0.11 |[ctan (sty)](http://www.ctan.org/tex-archive/macros/latex/unpacked/t1enc.sty)|| Done
 threeparttable|  916   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/threeparttable/threeparttable.pdf)||-
 asp2006       |  910   |  0.11 |[aspbooks (sty)](http://www.aspbooks.org/step1_getting_started/asp2006.sty)||-
 caption2      |  895   |  0.10 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/caption/caption-eng.pdf)||-
