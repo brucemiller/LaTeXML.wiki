@@ -42,7 +42,7 @@ authblk       |  1381  |  0.16 |[ctan](http://ctan.math.washington.edu/tex-archi
 aas_macros    |  1300  |  0.15 |[ctan](http://ctan.sharelatex.com/tex-archive/obsolete/macros/latex209/contrib/aasmacros/README)||-
 microtype     |  1274  |  0.15 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/microtype/microtype.pdf)||-
 {aipcheck}    |  1188  |  0.14 |[utoronto (tex)](www.cita.utoronto.ca/~matzner/svc/tex/aipproc/aipcheck.tex)||-
-braket        |  1156  |  0.13 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/braket/braket.pdf)||-
+braket        |  1156  |  0.13 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/braket/braket.pdf)|| Done
 lmodern       |  1146  |  0.13 |[ctan (deprecated)](http://www.ctan.org/tex-archive/info/lmodern)||-
 pslatex       |  1144  |  0.13 |[ctan (sty)](http://mirrors.ctan.org/macros/latex/contrib/pslatex/latex/pslatex.sty)||-
 pst-plot      |  1141  |  0.13 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/contrib/pst-plot/doc/pst-plot-doc.pdf)||-
@@ -55,10 +55,10 @@ psfig         |  944   |  0.11 |[ctan (man)](http://mirrors.ctan.org/graphics/ps
 overpic       |  929   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/overpic/overpic-readme.pdf)||-
 newlfont      |  928   |  0.11 |[hmc (sty)](http://mirror.hmc.edu/ctan/macros/latex/unpacked/newlfont.sty)||-
 t1enc         |  927   |  0.11 |[ctan (sty)](http://www.ctan.org/tex-archive/macros/latex/unpacked/t1enc.sty)|| Done
-threeparttable|  916   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/threeparttable/threeparttable.pdf)||-
+threeparttable|  916   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/threeparttable/threeparttable.pdf)|| Done
 asp2006       |  910   |  0.11 |[aspbooks (sty)](http://www.aspbooks.org/step1_getting_started/asp2006.sty)||-
 caption2      |  895   |  0.10 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/caption/caption-eng.pdf)||-
-type1cm       |  891   |  0.10 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/type1cm/type1cm-doc.pdf)||-
+type1cm       |  891   |  0.10 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/type1cm/type1cm-doc.pdf)|| Done
 breakurl      |  872   |  0.10 |[ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/breakurl/breakurl.pdf)||-
 diagrams      |  870   |  0.10 |[ctan (overview)](http://www.ctan.org/pkg/diagrams)||-
 espcrc1       |  856   |  0.10 |[arxiv (sty)](http://arxiv.org/macros/espcrc1.sty)||-
