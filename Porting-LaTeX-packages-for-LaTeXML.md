@@ -11,13 +11,13 @@ xy            |  17384 |  2.02 |?||-
 psfrag        |  15548 |  1.81 |[ctan](http://mirrors.rit.edu/CTAN/macros/latex/contrib/psfrag/pfgguide.pdf)||-
 fancyhdr      |  7786  |  0.91 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/fancyhdr/fancyhdr.pdf)||done
 algorithm (algorithms?)    |  5638  |  0.66 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/algorithms/algorithms.pdf)||-
-subfig        |  5340  |  0.62 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/subfig/subfig.pdf)||-
+subfig        |  5340  |  0.62 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/subfig/subfig.pdf)|| Done
 algorithmic (algorithmicx?)   |  5188  |  0.60 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/algorithmicx/algorithmicx.pdf)||-
 stmaryrd      |  5174  |  0.60 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/fonts/stmaryrd/stmaryrd.pdf)||[Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/stmaryrd.sty.ltxml)
 amsgen        |  5163  |  0.60 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/required/amslatex/math/amsgen.pdf)||-
 ifthen        |  4144  |  0.48 |[ctan](http://texdoc.net/texmf-dist/doc/latex/base/ifthen.pdf)||done
 epic          |  3777  |  0.44 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)||-
-slashed       |  3667  |  0.43 |[ctan (sty)](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/carlisle/slashed.sty)||-
+slashed       |  3667  |  0.43 |[ctan (sty)](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/carlisle/slashed.sty)|| Done
 tcilatex      |  3561  |  0.41 |[ctan (?)](http://ctan.mirrors.hoobly.com/macros/latex/contrib/sciwordconv/README)||-
 lineno        |  3336  |  0.39 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/lineno/lineno.pdf)|| Done
 wasysym       |  3326  |  0.39 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/wasysym/wasysym.pdf)||-
@@ -33,8 +33,8 @@ algorithm2e   |  1705  |  0.20 |[ctan](http://ctan.mirrors.hoobly.com/macros/lat
 relsize       |  1696  |  0.20 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/relsize/relsize-doc.pdf)|| Done
 newpasp       |  1695  |  0.20 |[iac](http://www.iac.es/proyecto/sattail/latex/newpaspman.pdf)||-
 soul          |  1664  |  0.19 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/soul/soul.pdf)||-
-colordvi      |  1627  |  0.19 |[ctan (tex)](http://www.ctan.org/tex-archive/systems/knuth/local/lib/colordvi.tex)||-
-emulateapj5   |  1616  |  0.19 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/emulateapj5.sty)||-
+colordvi      |  1627  |  0.19 |[ctan (tex)](http://www.ctan.org/tex-archive/systems/knuth/local/lib/colordvi.tex)|| Done
+emulateapj5   |  1616  |  0.19 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/emulateapj5.sty)|| Done
 fancybox      |  1609  |  0.19 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/fancybox/fancybox-doc.pdf)||-
 moriond       |  1480  |  0.17 |[columbia (sty)](http://www.nevis.columbia.edu/~haas/documents/Moriond2008/moriond.sty)||-
 rotate        |  1383  |  0.16 |[ctan (tex)](http://mirror.jmu.edu/pub/CTAN/macros/plain/contrib/misc/rotate.tex)||-
@@ -74,7 +74,7 @@ cjk           |  697   |  0.08 |[ctan](http://mirror.unl.edu/ctan/language/chine
 setstack      |  685   |  0.08 |[HAL (sty)](http://hal.archives-ouvertes.fr/docs/00/13/61/28/ANNEX/setstack.sty)||-
 delarray      |  674   |  0.08 |[ctan](http://mirrors.rit.edu/CTAN/macros/latex/required/tools/delarray.pdf)||-
 youngtab      |  659   |  0.08 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/latex/contrib/youngtab/youngtab.pdf)||-
-parskip       |  648   |  0.08 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/parskip/parskip-doc.pdf)||-
+parskip       |  648   |  0.08 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/parskip/parskip-doc.pdf)|| Done
 siunits       |  636   |  0.07 |[ctan](http://mirror.unl.edu/ctan/macros/latex/contrib/SIunits/SIunits.pdf)||-
 varioref      |  634   |  0.07 |[ctan](http://mirror.unl.edu/ctan/macros/latex/required/tools/varioref.pdf)||-
 subeqnar (subeqnarry?)      |  632   |  0.07 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/subeqnarray/subeqnarray.pdf)||-
