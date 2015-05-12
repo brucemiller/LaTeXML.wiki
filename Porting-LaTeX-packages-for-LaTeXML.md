@@ -37,7 +37,7 @@ colordvi      |  1627  |  0.19 |[ctan (tex)](http://www.ctan.org/tex-archive/sys
 emulateapj5   |  1616  |  0.19 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/emulateapj5.sty)|| Done
 fancybox      |  1609  |  0.19 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/fancybox/fancybox-doc.pdf)||-
 moriond       |  1480  |  0.17 |[columbia (sty)](http://www.nevis.columbia.edu/~haas/documents/Moriond2008/moriond.sty)||-
-rotate        |  1383  |  0.16 |[ctan (tex)](http://mirror.jmu.edu/pub/CTAN/macros/plain/contrib/misc/rotate.tex)|| Dpne
+rotate        |  1383  |  0.16 |[ctan (tex)](http://mirror.jmu.edu/pub/CTAN/macros/plain/contrib/misc/rotate.tex)|| Done
 authblk       |  1381  |  0.16 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/preprint/authblk.pdf)||-
 aas_macros    |  1300  |  0.15 |[ctan](http://ctan.sharelatex.com/tex-archive/obsolete/macros/latex209/contrib/aasmacros/README)||-
 microtype     |  1274  |  0.15 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/microtype/microtype.pdf)||-
