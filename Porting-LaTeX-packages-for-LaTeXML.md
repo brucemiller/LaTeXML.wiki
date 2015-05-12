@@ -41,7 +41,7 @@ rotate        |  1383  |  0.16 |[ctan (tex)](http://mirror.jmu.edu/pub/CTAN/macr
 authblk       |  1381  |  0.16 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/preprint/authblk.pdf)||-
 aas_macros    |  1300  |  0.15 |[ctan](http://ctan.sharelatex.com/tex-archive/obsolete/macros/latex209/contrib/aasmacros/README)||-
 microtype     |  1274  |  0.15 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/microtype/microtype.pdf)||-
-{aipcheck}    |  1188  |  0.14 |[utoronto (tex)](www.cita.utoronto.ca/~matzner/svc/tex/aipproc/aipcheck.tex)||-
+aipcheck    |  1188  |  0.14 |[utoronto (tex)](http://www.cita.utoronto.ca/~matzner/svc/tex/aipproc/aipcheck.tex)||-
 braket        |  1156  |  0.13 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/braket/braket.pdf)|| Done
 lmodern       |  1146  |  0.13 |[ctan (deprecated)](http://www.ctan.org/tex-archive/info/lmodern)||-
 pslatex       |  1144  |  0.13 |[ctan (sty)](http://mirrors.ctan.org/macros/latex/contrib/pslatex/latex/pslatex.sty)||-
