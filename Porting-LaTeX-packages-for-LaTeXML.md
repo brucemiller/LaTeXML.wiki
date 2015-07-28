@@ -32,7 +32,7 @@ axodraw       |  1826  |  0.21 |[ctan](http://ctan.sharelatex.com/tex-archive/gr
 algorithm2e   |  1705  |  0.20 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/algorithm2e/doc/algorithm2e.pdf)||-
 relsize       |  1696  |  0.20 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/relsize/relsize-doc.pdf)|| Done
 newpasp       |  1695  |  0.20 |[iac](http://www.iac.es/proyecto/sattail/latex/newpaspman.pdf)||-
-soul          |  1664  |  0.19 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/soul/soul.pdf)||-
+soul          |  1664  |  0.19 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/soul/soul.pdf)|| Done
 colordvi      |  1627  |  0.19 |[ctan (tex)](http://www.ctan.org/tex-archive/systems/knuth/local/lib/colordvi.tex)|| Done
 emulateapj5   |  1616  |  0.19 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/emulateapj5.sty)|| Done
 fancybox      |  1609  |  0.19 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/fancybox/fancybox-doc.pdf)||-
@@ -87,7 +87,7 @@ lastpage      |  546   |  0.06 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/c
 t2aenc.def    |  542   |  0.06 |[cmu (def)](http://www.cs.cmu.edu/afs/cs/misc/tex/common/teTeX-1.0/lib/texmf/tex/latex/cyrillic/t2aenc.def)||-
 anysize       |  542   |  0.06 |[ctan (deprecated)](http://mirror.unl.edu/ctan/macros/latex/contrib/anysize/anysize.pdf)||-
 marvosym      |  539   |  0.06 |[ctan](http://get-software.net/fonts/marvosym/doc/fonts/marvosym/marvodoc.pdf)||-
-todonotes     |  526   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/todonotes/todonotes.pdf)||-
+todonotes     |  526   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/todonotes/todonotes.pdf)|| Done
 feynmp (feynmp-auto?)        |  525   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)||-
 fancyheadings |  524   |  0.06 |[ctan (deprecated)](http://mirror.hmc.edu/ctan/macros/latex/contrib/fancyhdr/fancyheadings.sty)||-
 sectsty       |  514   |  0.06 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/sectsty/sectsty.pdf)||-
