@@ -13,7 +13,7 @@ fancyhdr      |  7786  |  0.91 |[ctan](http://ctan.mackichan.com/macros/latex/co
 algorithm (algorithms?)    |  5638  |  0.66 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/algorithms/algorithms.pdf)||-
 subfig        |  5340  |  0.62 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/subfig/subfig.pdf)|| Done
 algorithmic (algorithmicx?)   |  5188  |  0.60 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/algorithmicx/algorithmicx.pdf)||-
-stmaryrd      |  5174  |  0.60 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/fonts/stmaryrd/stmaryrd.pdf)||[Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/stmaryrd.sty.ltxml)
+stmaryrd      |  5174  |  0.60 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/fonts/stmaryrd/stmaryrd.pdf)||Done
 amsgen        |  5163  |  0.60 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/required/amslatex/math/amsgen.pdf)||-
 ifthen        |  4144  |  0.48 |[ctan](http://texdoc.net/texmf-dist/doc/latex/base/ifthen.pdf)||done
 epic          |  3777  |  0.44 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)||-
@@ -25,8 +25,8 @@ eepic         |  2919  |  0.34 |[ctan](http://get-software.net/macros/latex/cont
 xypic         |  2781  |  0.32 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/generic/diagrams/xypic/doc/xyrefer.pdf)||-
 apjfonts      |  2682  |  0.31 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/apjfonts.sty)|| Done
 espcrc2       |  2386  |  0.28 |[ctan (hty)](http://ctan.math.washington.edu/tex-archive/support/hypertex/tanmoy/espcrc2.hty)||-
-mathtools     |  2277  |  0.27 |[ctan](http://get-software.net/macros/latex/contrib/mh/mathtools.pdf)|| [Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/mathtools.sty.ltxml)
-esint         |  2104  |  0.24 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/contrib/esint/esint.pdf)|| [Under development](https://github.com/kpj/LaTeXML_Bindings_WIP/blob/master/bindings/esint.sty.ltxml)
+mathtools     |  2277  |  0.27 |[ctan](http://get-software.net/macros/latex/contrib/mh/mathtools.pdf)|| Done
+esint         |  2104  |  0.24 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/contrib/esint/esint.pdf)|| Done
 srcltx        |  1997  |  0.23 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/srcltx/srcltx.pdf)|| Done
 axodraw       |  1826  |  0.21 |[ctan](http://ctan.sharelatex.com/tex-archive/graphics/axodraw/axodraw.pdf)||-
 algorithm2e   |  1705  |  0.20 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/algorithm2e/doc/algorithm2e.pdf)||-
