@@ -20,7 +20,7 @@ epic          |  3777  |  0.44 |[ctan](http://ctan.math.utah.edu/ctan/tex-archiv
 slashed       |  3667  |  0.43 |[ctan (sty)](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/carlisle/slashed.sty)|| Done
 tcilatex      |  3561  |  0.41 |[ctan (?)](http://ctan.mirrors.hoobly.com/macros/latex/contrib/sciwordconv/README)||-
 lineno        |  3336  |  0.39 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/lineno/lineno.pdf)|| Done
-wasysym       |  3326  |  0.39 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/wasysym/wasysym.pdf)||-
+wasysym       |  3326  |  0.39 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/wasysym/wasysym.pdf)|| Done
 eepic         |  2919  |  0.34 |[ctan](http://get-software.net/macros/latex/contrib/eepic/eepic.pdf)||-
 xypic         |  2781  |  0.32 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/generic/diagrams/xypic/doc/xyrefer.pdf)||-
 apjfonts      |  2682  |  0.31 |[harvard (sty)](http://hea-www.harvard.edu/~alexey/emulateapj/apjfonts.sty)|| Done
