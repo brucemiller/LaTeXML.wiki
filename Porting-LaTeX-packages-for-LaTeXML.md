@@ -14,7 +14,7 @@ algorithm (algorithms?)    |  5638  |  0.66 |[ctan](http://ctan.mackichan.com/ma
 subfig        |  5340  |  0.62 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/subfig/subfig.pdf)|| Done
 algorithmic (algorithmicx?)   |  5188  |  0.60 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/algorithmicx/algorithmicx.pdf)||-
 stmaryrd      |  5174  |  0.60 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/fonts/stmaryrd/stmaryrd.pdf)||Done
-amsgen        |  5163  |  0.60 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/required/amslatex/math/amsgen.pdf)||-
+amsgen        |  5163  |  0.60 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/required/amslatex/math/amsgen.pdf)||Done
 ifthen        |  4144  |  0.48 |[ctan](http://texdoc.net/texmf-dist/doc/latex/base/ifthen.pdf)||done
 epic          |  3777  |  0.44 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)||-
 slashed       |  3667  |  0.43 |[ctan (sty)](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/carlisle/slashed.sty)|| Done
@@ -38,8 +38,8 @@ emulateapj5   |  1616  |  0.19 |[harvard (sty)](http://hea-www.harvard.edu/~alex
 fancybox      |  1609  |  0.19 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/fancybox/fancybox-doc.pdf)||-
 moriond       |  1480  |  0.17 |[columbia (sty)](http://www.nevis.columbia.edu/~haas/documents/Moriond2008/moriond.sty)||-
 rotate        |  1383  |  0.16 |[ctan (tex)](http://mirror.jmu.edu/pub/CTAN/macros/plain/contrib/misc/rotate.tex)|| Done
-authblk       |  1381  |  0.16 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/preprint/authblk.pdf)||-
-aas_macros    |  1300  |  0.15 |[ctan](http://ctan.sharelatex.com/tex-archive/obsolete/macros/latex209/contrib/aasmacros/README)||-
+authblk       |  1381  |  0.16 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/preprint/authblk.pdf)||Done
+aas_macros    |  1300  |  0.15 |[ctan](http://ctan.sharelatex.com/tex-archive/obsolete/macros/latex209/contrib/aasmacros/README)||Done
 microtype     |  1274  |  0.15 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/microtype/microtype.pdf)||-
 aipcheck    |  1188  |  0.14 |[utoronto (tex)](http://www.cita.utoronto.ca/~matzner/svc/tex/aipproc/aipcheck.tex)||-
 braket        |  1156  |  0.13 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/braket/braket.pdf)|| Done
@@ -51,7 +51,7 @@ pdfsync       |  1110  |  0.13 |[ctan](http://mirror.utexas.edu/ctan/macros/late
 algpseudocode |  989   |  0.12 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/algorithmicx/algpseudocode.sty)||-
 pb-diagram    |  961   |  0.11 |[ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/pb-diagram/pb-manual.pdf)||-
 slashbox      |  947   |  0.11 |[ctan (sty)](http://mirrors.ctan.org/macros/latex/contrib/slashbox/slashbox.sty)||-
-psfig         |  944   |  0.11 |[ctan (man)](http://mirrors.ctan.org/graphics/psfig/doc/psfig.man)||-
+psfig         |  944   |  0.11 |[ctan (man)](http://mirrors.ctan.org/graphics/psfig/doc/psfig.man)||Done
 overpic       |  929   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/overpic/overpic-readme.pdf)||-
 newlfont      |  928   |  0.11 |[hmc (sty)](http://mirror.hmc.edu/ctan/macros/latex/unpacked/newlfont.sty)||-
 t1enc         |  927   |  0.11 |[ctan (sty)](http://www.ctan.org/tex-archive/macros/latex/unpacked/t1enc.sty)|| Done
@@ -59,7 +59,7 @@ threeparttable|  916   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/co
 asp2006       |  910   |  0.11 |[aspbooks (sty)](http://www.aspbooks.org/step1_getting_started/asp2006.sty)||-
 caption2      |  895   |  0.10 |[ctan](http://mirror.jmu.edu/pub/CTAN/macros/latex/contrib/caption/caption-eng.pdf)||-
 type1cm       |  891   |  0.10 |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/type1cm/type1cm-doc.pdf)|| Done
-breakurl      |  872   |  0.10 |[ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/breakurl/breakurl.pdf)||-
+breakurl      |  872   |  0.10 |[ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/breakurl/breakurl.pdf)||Done
 diagrams      |  870   |  0.10 |[ctan (overview)](http://www.ctan.org/pkg/diagrams)||-
 espcrc1       |  856   |  0.10 |[arxiv (sty)](http://arxiv.org/macros/espcrc1.sty)||-
 sidecap       |  854   |  0.10 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/sidecap/sidecap.pdf)||-
