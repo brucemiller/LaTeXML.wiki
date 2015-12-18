@@ -43,17 +43,17 @@ aas_macros    |  1300  |  0.15 |[ctan](http://ctan.sharelatex.com/tex-archive/ob
 microtype     |  1274  |  0.15 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/microtype/microtype.pdf)||-
 aipcheck    |  1188  |  0.14 |[utoronto (tex)](http://www.cita.utoronto.ca/~matzner/svc/tex/aipproc/aipcheck.tex)||-
 braket        |  1156  |  0.13 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/braket/braket.pdf)|| Done
-lmodern       |  1146  |  0.13 |[ctan (deprecated)](http://www.ctan.org/tex-archive/info/lmodern)||-
+lmodern       |  1146  |  0.13 |[ctan (deprecated)](http://www.ctan.org/tex-archive/info/lmodern)||Done
 pslatex       |  1144  |  0.13 |[ctan (sty)](http://mirrors.ctan.org/macros/latex/contrib/pslatex/latex/pslatex.sty)|| Done
 pst-plot      |  1141  |  0.13 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/contrib/pst-plot/doc/pst-plot-doc.pdf)||-
-balance       |  1136  |  0.13 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/preprint/balance.pdf)||-
+balance       |  1136  |  0.13 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/preprint/balance.pdf)||Done
 pdfsync       |  1110  |  0.13 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/pdfsync/pdfsync-doc.pdf)|| Done
 algpseudocode |  989   |  0.12 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/algorithmicx/algpseudocode.sty)||-
 pb-diagram    |  961   |  0.11 |[ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/pb-diagram/pb-manual.pdf)||-
 slashbox      |  947   |  0.11 |[ctan (sty)](http://mirrors.ctan.org/macros/latex/contrib/slashbox/slashbox.sty)||-
 psfig         |  944   |  0.11 |[ctan (man)](http://mirrors.ctan.org/graphics/psfig/doc/psfig.man)||Done
 overpic       |  929   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/overpic/overpic-readme.pdf)||-
-newlfont      |  928   |  0.11 |[hmc (sty)](http://mirror.hmc.edu/ctan/macros/latex/unpacked/newlfont.sty)||-
+newlfont      |  928   |  0.11 |[hmc (sty)](http://mirror.hmc.edu/ctan/macros/latex/unpacked/newlfont.sty)||Done
 t1enc         |  927   |  0.11 |[ctan (sty)](http://www.ctan.org/tex-archive/macros/latex/unpacked/t1enc.sty)|| Done
 threeparttable|  916   |  0.11 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/threeparttable/threeparttable.pdf)|| Done
 asp2006       |  910   |  0.11 |[aspbooks (sty)](http://www.aspbooks.org/step1_getting_started/asp2006.sty)||-
@@ -78,7 +78,7 @@ parskip       |  648   |  0.08 |[ctan](http://ctan.math.washington.edu/tex-archi
 siunits       |  636   |  0.07 |[ctan](http://mirror.unl.edu/ctan/macros/latex/contrib/SIunits/SIunits.pdf)||-
 varioref      |  634   |  0.07 |[ctan](http://mirror.unl.edu/ctan/macros/latex/required/tools/varioref.pdf)||-
 subeqnar (subeqnarry?)      |  632   |  0.07 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/subeqnarray/subeqnarray.pdf)||-
-showkeys      |  600   |  0.07 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/latex/required/tools/showkeys.pdf)||-
+showkeys      |  600   |  0.07 |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/latex/required/tools/showkeys.pdf)||Done
 fix-cm        |  599   |  0.07 |[ctan (sty)](http://www.ctan.org/tex-archive/macros/latex/unpacked/fix-cm.sty)|| Done
 asp2010       |  594   |  0.07 |[aspbooks (sty)](http://aspbooks.org/step1_getting_started/asp2010.sty)||-
 stfloats      |  578   |  0.07 |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/sttools/stfloats.pdf)||-
@@ -87,7 +87,7 @@ lastpage      |  546   |  0.06 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/c
 t2aenc.def    |  542   |  0.06 |[cmu (def)](http://www.cs.cmu.edu/afs/cs/misc/tex/common/teTeX-1.0/lib/texmf/tex/latex/cyrillic/t2aenc.def)||-
 anysize       |  542   |  0.06 |[ctan (deprecated)](http://mirror.unl.edu/ctan/macros/latex/contrib/anysize/anysize.pdf)||-
 marvosym      |  539   |  0.06 |[ctan](http://get-software.net/fonts/marvosym/doc/fonts/marvosym/marvodoc.pdf)||-
-todonotes     |  526   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/todonotes/todonotes.pdf)|| Done
+todonotes     |  526   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/todonotes/todonotes.pdf)|| -
 feynmp (feynmp-auto?)        |  525   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)||-
 fancyheadings |  524   |  0.06 |[ctan (deprecated)](http://mirror.hmc.edu/ctan/macros/latex/contrib/fancyhdr/fancyheadings.sty)||-
 sectsty       |  514   |  0.06 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/sectsty/sectsty.pdf)||-
