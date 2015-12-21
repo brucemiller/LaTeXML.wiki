@@ -66,7 +66,7 @@ sidecap       |  854   |  0.10 |[ctan](http://ctan.mirrors.hoobly.com/macros/lat
 jheppub       |  836   |  0.10 |[sissa (overview)](http://jhep.sissa.it/jhep/help/JHEP_TeXclass.jsp)||-
 subcaption    |  816   |  0.10 |[ctan](http://mirror.unl.edu/ctan/macros/latex/contrib/caption/subcaption.pdf)||-
 cases         |  803   |  0.09 |[ctan](http://ctan.math.washington.edu/tex-archive/macros/latex/contrib/cases/cases.pdf)||-
-mathbbol      |  782   |  0.09 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/jknappen/00readme.txt)||-
+mathbbol      |  782   |  0.09 |[ctan](http://ctan.mackichan.com/macros/latex/contrib/jknappen/00readme.txt)||Done
 aecompl       |  753   |  0.09 |[ctan (sty)](http://ctan.mackichan.com/fonts/ae/tex/aecompl.sty)||-
 layout        |  724   |  0.08 |[ctan](http://ctan.mirrors.hoobly.com/macros/latex/required/tools/layout.pdf)||-
 vmargin       |  710   |  0.08 |[ctan](http://mirror.math.ku.edu/tex-archive/macros/latex/contrib/vmargin/vmargin.pdf)||-
@@ -86,7 +86,7 @@ boxedminipage |  560   |  0.07 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/c
 lastpage      |  546   |  0.06 |[ctan](http://mirror.hmc.edu/ctan/macros/latex/contrib/lastpage/lastpage.pdf)||-
 t2aenc.def    |  542   |  0.06 |[cmu (def)](http://www.cs.cmu.edu/afs/cs/misc/tex/common/teTeX-1.0/lib/texmf/tex/latex/cyrillic/t2aenc.def)||-
 anysize       |  542   |  0.06 |[ctan (deprecated)](http://mirror.unl.edu/ctan/macros/latex/contrib/anysize/anysize.pdf)||-
-marvosym      |  539   |  0.06 |[ctan](http://get-software.net/fonts/marvosym/doc/fonts/marvosym/marvodoc.pdf)||-
+marvosym      |  539   |  0.06 |[ctan](http://get-software.net/fonts/marvosym/doc/fonts/marvosym/marvodoc.pdf)||Done
 todonotes     |  526   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/todonotes/todonotes.pdf)|| -
 feynmp (feynmp-auto?)        |  525   |  0.06 |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)||-
 fancyheadings |  524   |  0.06 |[ctan (deprecated)](http://mirror.hmc.edu/ctan/macros/latex/contrib/fancyhdr/fancyheadings.sty)||-
