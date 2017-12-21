@@ -19,7 +19,9 @@ you to more easily extend and enhance LaTeXML with new bindings, post-processing
 stylesheets and ultimately even new special-purpose post-processors.  See [[LaTeXML Plugins|LaTeXML-Plugins]].
 
 ## Applying LaTeXML to Large Corpora
-The [arXMLiv Project](http://arXMLiv.kwarc.info) at [Jacobs University](http://jacobs-university.de) uses LaTeXML to transform various large LaTeX corpora to XML maintains a [branch](https://github.com/KWARC/LaTeXML) with experimental features and a set of [experimental LaTeXML bindings](https://svn.kwarc.info/repos/arXMLiv/trunk/sty) that you can [contribute to](https://trac.kwarc.info/arXMLiv/wiki/contribute).
+The [arXMLiv Project](http://arXMLiv.kwarc.info) at [Jacobs University](http://jacobs-university.de) uses LaTeXML to transform various large LaTeX corpora to XML maintains a [branch](https://github.com/KWARC/LaTeXML) with experimental features and a set of [experimental LaTeXML bindings](https://svn.kwarc.info/repos/arXMLiv/trunk/sty) that you can [contribute to](https://trac.kwarc.info/arXMLiv/wiki/contribute).  
+
+Currently these subdomains to kwarc.info are inaccessible due to expired security certificates and HSTS being turned on.
 
 ## Integrating LaTeXML into TeX editors
 
