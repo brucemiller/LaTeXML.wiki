@@ -5,7 +5,7 @@ You are looking at the LaTeXML developer portal on GitHub.
 The main communication tools are the [mailing list](http://lists.jacobs-university.de/mailman/listinfo/project-latexml) and the [issue tracker](https://github.com/brucemiller/LaTeXML/issues). 
 
 ## LaTeXML Overview
-[LaTeXML](http://dlmf.nist.gov/LaTeXM) is a comprehensive LaTeX to XML converter written by Bruce Miller for the [DLMF project at NIST](http://dlmf.nist.gov). The LaTeXML distribution consists of 
+[LaTeXML](http://dlmf.nist.gov/LaTeXML/) is a comprehensive LaTeX to XML converter written by Bruce Miller for the [DLMF project at NIST](http://dlmf.nist.gov). The LaTeXML distribution consists of 
  * the ```latexml``` program, written in ```Perl```, that attempts to faithfully mimic TeX's behaviour, but produces XML instead of dvi or PDF. The document model of the target XML makes explicit the model implied by LaTeX. The processing and model are both extensible; you can define the mapping between TeX constructs and the XML fragments to be created. 
  * A postprocessor, ```latexmlpost```  converts this XML into other formats such as HTML or XHTML, with options to convert the math into MathML or images.
  * A set of [LaTeXML bindings](https://github.com/brucemiller/LaTeXML/tree/master/lib/LaTeXML/Package) for commonly used LaTeX packages. 
