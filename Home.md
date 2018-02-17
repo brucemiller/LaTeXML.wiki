@@ -1,28 +1,27 @@
-# The LaTeXML Developer Portal
+# LaTeXML Tips & Tricks
+This Wiki provides (primarily) _User_ supplied tips and tricks on how to use and customize LaTeXML.
+It supplements the installation guides at [LaTeXML](https://dlmf.nist.gov/LaTeXML/) and the [LaTeXML Manual](https://dlmf.nist.gov/LaTeXML/Manual/).
+If you have ideas that can help your fellow users, please add that information in the appropriate places
+(but please be **nice**!)
 
-You are looking at the LaTeXML developer portal on GitHub. 
-
-The main communication tools are the [mailing list](http://lists.jacobs-university.de/mailman/listinfo/project-latexml) and the [issue tracker](https://github.com/brucemiller/LaTeXML/issues). 
+_**Please Note:** The information in this Wiki is **not** verified or endorsed by the authors of LaTeXML. In particularly, we cannot vouch for any sites or software linked to from these pages. Use at your own risk._
 
 ## LaTeXML Overview
-[LaTeXML](http://dlmf.nist.gov/LaTeXML/) is a comprehensive LaTeX to XML converter written by Bruce Miller for the [DLMF project at NIST](http://dlmf.nist.gov). The LaTeXML distribution consists of 
- * the ```latexml``` program, written in ```Perl```, that attempts to faithfully mimic TeX's behaviour, but produces XML instead of dvi or PDF. The document model of the target XML makes explicit the model implied by LaTeX. The processing and model are both extensible; you can define the mapping between TeX constructs and the XML fragments to be created. 
- * A postprocessor, ```latexmlpost```  converts this XML into other formats such as HTML or XHTML, with options to convert the math into MathML or images.
- * A set of [LaTeXML bindings](https://github.com/brucemiller/LaTeXML/tree/master/lib/LaTeXML/Package) for commonly used LaTeX packages. 
+The goal of [LaTeXML](http://dlmf.nist.gov/LaTeXML/) is to convert LaTeX documents into various XML related formats including HTML, XHTML, MathML, SVG, and more. Whereas the traditional LaTeX programs produce dvi or pdf, which are basically forms of "ink on paper", the XML formats we target require more semantics and document structure.  To do that we must preserve (and sometimes infer) the semantics and structure associated with the markup that was used.
+In particular, while we attempt to faithfully mimic TeX's (sometimes peculiar) operation, we must intercept the
+interesting markup that carry semantic or structural information and record it.  This is where [[Bindings|Bindings]] come into play: they are the LaTeXML-specific equivalent of a LaTeX package which defines the specific XML that will be generated for the given markup, rather than just putting ink to paper.
+
+The core processing, `latexml`, converts the TeX to an intermediate XML which models the document structure implicit in LaTeX and which carries both semantic and visual formatting information. That XML his then post-processed, `latexmlpost`, to fill in bibliographies, cross-referencing, conversion of the math markup to the desired form (such as MathML or images) and then to the final desired format using XSLT.  All steps are customizable (or are ultimately intended to be).
 
 ## LaTeXML Development and Contributions
-Bruce Miller follows a relatively closed development model where he controls all aspects of the development and code of the master branch to ensure quality. As many aspects of the system are intricately intertwined, this is a sensible approach. 
+See [[How to Contribute|How-to-Contribute]] for more information.
 
-## LaTeXML Plugins
-We've begun to define (and refine) a Plugin architecture for LaTeXML which will allow
-you to more easily extend and enhance LaTeXML with new bindings, post-processing options,
-stylesheets and ultimately even new special-purpose post-processors.  See [[LaTeXML Plugins|LaTeXML-Plugins]].
+## Installation Guides
+See [[Installation Guides|Installation-Guides]] for supplemental information about installing LaTeXML.
 
-## Applying LaTeXML to Large Corpora
-The [arXMLiv Project](http://arXMLiv.kwarc.info) at [Jacobs University](http://jacobs-university.de) uses LaTeXML to transform various large LaTeX corpora to XML maintains a [branch](https://github.com/KWARC/LaTeXML) with experimental features and a set of [experimental LaTeXML bindings](https://svn.kwarc.info/repos/arXMLiv/trunk/sty) that you can [contribute to](https://trac.kwarc.info/arXMLiv/wiki/contribute).  
+## Extensions & Tools
+See [[LaTeXML Extensions & Tools|LaTeXML-Extensions]] for available extension packages, Plugins and other tools
+for use with LaTeXML.
 
-Currently these subdomains to kwarc.info are inaccessible due to expired security certificates and HSTS being turned on.
-
-## Integrating LaTeXML into TeX editors
-
-Many [TeX editors](https://en.wikipedia.org/wiki/Comparison_of_TeX_editors) have an integrated preview or export option. [This page](https://github.com/brucemiller/LaTeXML/wiki/Integrating-LaTeXML-into-TeX-editors) explains how to configure them in order to use LaTeXML as a TeX processing engine.
+## Interesting Applications
+See [[Interesting Applications|Interesting-Applications]] for a list of interesting applications of LaTeXML.  Please feel free to add your own projects to this list.
