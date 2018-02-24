@@ -13,6 +13,7 @@ Using [cpanminus](https://metacpan.org/pod/App::cpanminus) is a simple and quick
  * makes it straightforward to work with multiple forks of latexml. 
    - Switching the active installation requires a single `cpanm .` in the chosen repository working directory.
  * possible to test multiple Perl versions when combined with [perlbrew](https://perlbrew.pl/)
+ * automatically installs dependencies, as long as the underlying system packages are already available (e.g. `libxml2-dev`)
  * offers the most recent versions of dependent packages, including the dev linting tools
 
 ### Local installation
@@ -40,7 +41,7 @@ Using [cpanminus](https://metacpan.org/pod/App::cpanminus) is a simple and quick
     cpanm Perl::Critic Perl::Tidy
     ```
 
-A caveat to keep in mind with this approach is that you may see some weird classes of errors if you install LaTeXML both globally (say via a package manager or classic `sudo cpan`), and locally via cpanminus. It is usually recommended to only install latexml using a single pipeline, to keep things simple.
+A caveat to keep in mind with this approach is that you may see some weird classes of errors if you install LaTeXML both globally (say via a package manager or classic `sudo make install`), and locally via cpanminus. It is usually recommended to only install latexml using a single pipeline, to keep things simple.
 
 ## Tip I. Speeding up test runs on multi core CPUs
    The default execution of perl's `Test::Harness` test runs happens in a single process and thread, and is needlessly slow on modern systems. Setting the `HARNESS_OPTIONS` environment variable allows to leverage the full compute power of modern systems, e.g. by adding to your `.bashrc` or equivalent:
