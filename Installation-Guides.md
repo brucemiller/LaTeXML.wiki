@@ -12,8 +12,8 @@ Using [cpanminus](https://metacpan.org/pod/App::cpanminus) is a simple and quick
  * requires no system privileges 
  * makes it straightforward to work with multiple forks of latexml. 
    - Switching the active installation requires a single `cpanm .` in the chosen repository working directory.
- * possible to test multiple Perl versions when combined with [perlbrew](https://perlbrew.pl/)
- * automatically installs dependencies, as long as the underlying system packages are already available (e.g. `libxml2-dev`)
+ * possible to test multiple perl versions when combined with [perlbrew](https://perlbrew.pl/)
+ * automatically installs CPAN perl dependencies, as long as the underlying system packages are already available (e.g. `libxml2-dev`)
  * offers the most recent versions of dependent packages, including the dev linting tools
 
 ### Local installation
