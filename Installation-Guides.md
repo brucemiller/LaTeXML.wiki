@@ -32,12 +32,13 @@ Using [cpanminus](https://metacpan.org/pod/App::cpanminus) is a simple and quick
     ln -s tools/pre-commit .git/hooks
     cpanm .
     ```
+    
+    Additionally, for certain quick fixes you may want to reinstall without running tests at all (e.g. fixing a typo while prototyping), which you can do neatly via `cpanm . --notest`. 
+
  4. Install linting tools
     ```
     cpanm Perl::Critic Perl::Tidy
     ```
-    
-    Additionally, for certain quick fixes you may want to reinstall without running tests at all (e.g. fixing a typo while prototyping), which you can do neatly via `cpanm . --notest`. 
 
 A caveat to keep in mind with this approach is that you may see some weird classes of errors if you install LaTeXML both globally (say via a package manager or classic `sudo cpan`), and locally via cpanminus. It is usually recommended to only install latexml using a single pipeline, to keep things simple.
 
