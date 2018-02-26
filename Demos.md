@@ -1,6 +1,6 @@
 ## Try LaTeXML online
 
-You can try LaTeXML online [here](http://latexml.mathweb.org/editor) (you can select Examples at the bottom left)
+You can try LaTeXML online [here](http://latexml.mathweb.org/editor) (you can "select examples" at the bottom left)
 
 ## Examples
 
