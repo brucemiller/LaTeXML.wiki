@@ -19,6 +19,10 @@ See [[How to Contribute|How-to-Contribute]] for more information.
 ## Installation Guides
 See [[Installation Guides|Installation-Guides]] for supplemental information about installing LaTeXML.
 
+## Demos
+
+See [[the Demos page|Demos]] for a list of use cases with their respective LaTeXML command-line options. Do you want a special flavor of math markup, or an embeddable snippet as output? This is the page to find out how.
+
 ## Extensions & Tools
 See [[LaTeXML Extensions & Tools|LaTeXML-Extensions]] for available extension packages, Plugins and other tools
 for use with LaTeXML.
