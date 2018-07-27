@@ -2,7 +2,7 @@ This page provides user supplied guides and workarounds to installation issues.
 It supplements the 'Official' [Get LaTeXML](https://dlmf.nist.gov/LaTeXML/get.html) page.
 
 ## 1. HomeBrew on MacOS
-_Coming Soon_
+Some issues with dependencies; See the discussion in [#929](https://github.com/brucemiller/LaTeXML/issues/929)
 
 ## 2. cpanm (development and build systems)
 
