@@ -32,7 +32,7 @@ use `tools/latexmllint` to check & reformat (you'll need the `Perl::Critic` modu
 After developing your code/patches (and maybe even during the coding), run `make test` to verify that the
 changes haven't introduced any unexpected side effects.  If a test case fails, say `t/suite/case`, you can use
 ```
-tools/maketest --compare t/suite/case
+tools/maketests --compare t/suite/case
 ```
 to see the diffs between the (presumably) correct xml and your current output.
 
@@ -41,6 +41,6 @@ If you create a new binding, see the [[Bindings|Bindings]] page for more informa
 You may want to create a new test case, say `newtest.tex`.  Usually, I develop the binding & test file together, continually examining the xml output from `latexml` to see that it is as desired.
 Once it is, please add the tex file, to an appropriate subdirectory under `t`, say `t/mypackage`, and use 
 ```
-tools/maketest t/mypackage/newtest
+tools/maketests t/mypackage/newtest
 ```
 to create the corresponding XML and PDF files.
