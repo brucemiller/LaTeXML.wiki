@@ -35,7 +35,7 @@ The `latexmlc` executable provides a combined interface for both core and post p
    latexmlc 'literal:\sqrt{x}' --whatsin=math --whatsout=math --pmml --cmml --mathtex
    ```
 
-5.1. LaTeX formula to a MathML expression with a linguistics-motivated "math lexemes" annotation 
+   - LaTeX formula to a MathML expression with a linguistics-motivated "math lexemes" annotation 
    ```
    latexmlc 'literal:\sqrt{x}' --whatsin=math --whatsout=math --pmml --cmml --mathlex --preload=llamapun.sty
    ```
