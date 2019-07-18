@@ -1,7 +1,7 @@
 Below's a list of the most commonly missing bindings from arXiv, via [CorTeX](https://corpora.mathweb.org/corpus/arxmliv/tex_to_html/warning/missing_file?all=true).
 
 The percentage is from all arXiv publications currently in CorTeX (~1,41 million).
-For a list of **already supported** packages and styles loaded during the arXiv conversion, see the [loaded_file info report](https://corpora.mathweb.org/corpus/arxmliv/tex_to_html/info/loaded_file?all=true)
+For a list of **already supported** packages and styles loaded during the arXiv conversion, see the [loaded_file info report](https://corpora.mathweb.org/corpus/arxmliv/tex_to_html/info/loaded_file)
 
 Name          | Papers |  %    | Link to Docs | Status
 --------------|--------|:-----:|:------------:|:------:
