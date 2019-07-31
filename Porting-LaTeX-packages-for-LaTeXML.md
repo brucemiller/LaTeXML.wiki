@@ -83,7 +83,7 @@ appolb    | 1662    |  0.12% |-|
 mdwmath   | 1661    |  0.12% |-|
 ws-procs9x6   | 1661    |  0.12% |-|
 iaus    | 1661    |  0.12% |-|
-subeqnarray   | 1629    |  0.12% |[ctan](http://ctan.mackichan.com/macros/latex/contrib/subeqnarray/subeqnarray.pdf)|
+subeqnarray   | 1629    |  0.12% |[ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/subeqnarray/subeqnarray.pdf)|
 spie    | 1624    |  0.11% |-|
 delarray    | 1622    |  0.11% |[ctan](http://mirrors.rit.edu/CTAN/macros/latex/required/tools/delarray.pdf)|
 mdwtab    | 1601    |  0.11% |-|
