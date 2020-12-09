@@ -202,6 +202,6 @@ mathcomp 	|	767 | 0.05% | - |
 kantlipsum 	|	766 | 0.05% | - |
 texdraw 	|	760 | 0.05% | - |
 fancyref 	|	751 | 0.05% | - |
-sig-alternate-05-2015
+sig-alternate-05-2015 | 742 | 0.05% | - |
 aeguill 	|	740 | 0.05% | - |
 young 	|	736 | 0.05% | - |
