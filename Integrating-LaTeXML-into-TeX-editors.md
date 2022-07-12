@@ -38,9 +38,7 @@ Note: LaTeXML does not have non-zero exit status code when a parsing error happe
 
 # LyX
 
-LaTeXML currently has a [bug with the babel package](https://github.com/brucemiller/LaTeXML/issues/487). So if you want to use LaTeXML with LyX, first disable babel in Tools → Preferences → Languages Settings → Language Package.
-
-Now in Tools → Preferences → File Handling → File Formats, create two new formats "HTML5" and "EPUB3" with respective short names html5/epub and extensions html/epub. Check the boxes "Document format" & "Show in export menu" and choose your favorite browser/reader as a viewer. For "HTML5", use the same copier as for the existing "HTML" format: `python -tt $$s/scripts/ext_copy.py -e html,png,css $$i $$o`, so that the files will be copied into one directory.
+In Tools → Preferences → File Handling → File Formats, create two new formats "HTML5" and "EPUB3" with respective short names html5/epub and extensions html/epub. Check the boxes "Document format" & "Show in export menu" and choose your favorite browser/reader as a viewer. For "HTML5", use the same copier as for the existing "HTML" format: `python -tt $$s/scripts/ext_copy.py -e html,png,css $$i $$o`, so that the files will be copied into one directory.
 
 In Tools → Preferences → File Handling → Converters add two converters from "LaTeX (plain)" to "HTML5" & "EPUB3" respectively. In the Converter field, use  the command `latexmlc --dest $$o $$i`. The LyX interface to export/preview the LaTeX document should now be able to handle the HTML5/EPUB3 formats! 
 
