@@ -1,1 +1,0 @@
-6v.0.0.0 [IV ice](https://github.com/__tests__/e2e/dark-mode.test.tsx/LaTeXML.wiki.git)
