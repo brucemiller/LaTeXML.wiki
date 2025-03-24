@@ -1,207 +1,233 @@
 Below's a list of the most commonly missing bindings from arXiv, via [CorTeX](https://corpora.mathweb.org/corpus/arxmliv/tex_to_html/warning/missing_file?all=true).
 
-The percentage is from all arXiv publications currently in CorTeX (~1,63 million, upto 11.2020).
+The percentage is from all arXiv publications currently in CorTeX (~2,42 million, upto 02.2025).
 For a list of **already supported** packages and styles loaded during the arXiv conversion, see the [loaded_file info report](https://corpora.mathweb.org/corpus/arxmliv/tex_to_html/info/loaded_file)
 
-Name          | Papers |  %    | Link to Docs | Status
---------------|--------|:-----:|:------------:|:------:
+Name          | Papers |  %    | Link to Docs | Status?
+--------------|--------|:-----:|:------------:|:-------
+epic | 1.85% | 43897 | [ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)|
+biblatex | 1.11% | 26410 | [ctan](https://mirrors.rit.edu/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf)|
+arydshln | 1.07% | 25405 | [ctan](https://mirrors.mit.edu/CTAN/macros/latex/contrib/arydshln/arydshln-man.pdf)|
+xstring | 0.92% | 21720 | [ctan](https://mirrors.rit.edu/CTAN/macros/generic/xstring/xstring-en.pdf)|
+mdframed | 0.83% | 19755 | [ctan](https://mirrors.ibiblio.org/pub/mirrors/CTAN/macros/latex/contrib/mdframed/mdframed.pdf)|
+mhchem | 0.63% | 15015 | [ctan](https://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/mhchem/mhchem.pdf)|
+inconsolata | 0.63% | 14963 | [ctan](https://mirrors.ibiblio.org/pub/mirrors/CTAN/fonts/inconsolata/doc/inconsolata-doc.pdf)|
+tabu | 0.59% | 14096 | [ctan](https://ctan.mirrors.hoobly.com/macros/latex/contrib/tabu/tabu.pdf)|
+scalerel | 0.53% | 12502 | [ctan](https://us.mirrors.cicku.me/ctan/macros/latex/contrib/scalerel/scalerel.pdf)|
+stackengine | 0.5% | 11884 | - |
+xr.sty | 0.46% | 10951 | - |
+floatrow | 0.45% | 10782 | - |
+tensor | 0.45% | 10575 | - |
+breqn.sty | 0.43% | 10249 | - |
+MnSymbol | 0.43% | 10113 | - |
+eepic | 0.39% | 9278 |[ctan](http://get-software.net/macros/latex/contrib/eepic/eepic.pdf)|
+extarrows | 0.39% | 9269 | - |
+pst-plot | 0.37% | 8849 | [ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/contrib/pst-plot/doc/pst-plot-doc.pdf)|
+datetime | 0.36% | 8585 | - |
+cuted | 0.36% | 8507 | - |
+mciteplus.sty | 0.33% | 7798 | - |
+scrartcl | 0.28% | 6655 | - |
+mwe | 0.28% | 6628 | - |
+sn-jnl | 0.28% | 6604 | - |
+nccmath | 0.28% | 6565 | - |
+bibentry | 0.27% | 6303 | - |
+blkarray | 0.26% | 6118 | - |
+stackrel | 0.25% | 5951 | - |
+pbox | 0.25% | 5934 | - |
+filecontents | 0.24% | 5724 | - |
+jpconf | 0.24% | 5622 | - |
+centernot | 0.23% | 5528 | - |
+tocloft | 0.23% | 5506 | - |
+achemso | 0.23% | 5457 | - |
+bigints | 0.22% | 5124 | - |
+youngtab | 0.22% | 5110 | [ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/latex/contrib/youngtab/youngtab.pdf)|
+bigstrut | 0.21% | 5078 | - |
+textgreek | 0.21% | 4878 | - |
+ctable | 0.2% | 4822 | - |
+manyfoot | 0.2% | 4721 | - |
+nth | 0.19% | 4604 | - |
+asciienc | 0.19% | 4537 | - |
+dirtytalk | 0.19% | 4466 | - |
+esvect | 0.18% | 4373 | - |
+scrextend | 0.18% | 4342 | - |
+xifthen | 0.18% | 4322 | - |
+imsart | 0.18% | 4221 | - |
+environ | 0.18% | 4203 | - |
+mathalfa | 0.18% | 4187 | - |
+mdwlist | 0.18% | 4155 | - |
+layout | 0.18% | 4152 | [ctan](http://ctan.mirrors.hoobly.com/macros/latex/required/tools/layout.pdf)|
+ytableau | 0.17% | 4143 | - |
+pb-diagram | 0.17% | 4115 | [ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/pb-diagram/pb-manual.pdf)|
+morefloats | 0.17% | 4081 | - |
+fontawesome | 0.17% | 3957 | - |
+titletoc | 0.17% | 3919 | - |
+tabularray.sty | 0.16% | 3854 | - |
+moreverb | 0.16% | 3840 | - |
+textpos | 0.16% | 3829 | - |
+pict2e | 0.16% | 3802 | - |
+yhmath | 0.16% | 3745 | - |
+anysize | 0.16% | 3725 | [ctan (deprecated)](http://mirror.unl.edu/ctan/macros/latex/contrib/anysize/anysize.pdf)|
+eptcs | 0.16% | 3716 | - |
+eqparbox | 0.16% | 3715 | - |
+mdwmath | 0.15% | 3592 | - |
+xpatch | 0.15% | 3590 | - |
+leftidx | 0.15% | 3581 | - |
+wlscirep | 0.15% | 3552 | - |
+calligra | 0.15% | 3550 | - |
+mdwtab | 0.15% | 3498 | - |
+abstract | 0.14% | 3393 | - |
+xr-hyper | 0.14% | 3334 | - |
+multibib | 0.14% | 3314 | - |
+anyfontsize | 0.14% | 3310 | - |
+spie | 0.13% | 3027 | - |
+chemformula | 0.13% | 3014 | - |
+forest | 0.13% | 2979 | - |
+aliascnt | 0.12% | 2944 | - |
+jfm | 0.12% | 2940 | - |
+ascmac | 0.12% | 2938 | - |
+nicematrix | 0.12% | 2938 | - |
+diagrams | 0.12% | 2890 | [ctan (overview)](http://www.ctan.org/pkg/diagrams)|
+bigdelim | 0.12% | 2854 | - |
+colonequals | 0.12% | 2850 | - |
+mathdesign | 0.12% | 2796 | - |
+epl2 | 0.12% | 2769 | - |
+pgffor | 0.11% | 2711 | - |
+feynmp | 0.11% | 2681 | [ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)|
+breakcites | 0.11% | 2677 | - |
+qcircuit | 0.11% | 2617 | - |
+tikz-feynman | 0.11% | 2594 | - |
+IEEEtrantools | 0.11% | 2584 | - |
+boldline | 0.11% | 2550 | - |
+pinlabel.sty | 0.11% | 2513 | - |
+csvsimple | 0.11% | 2496 | - |
+kantlipsum | 0.1% | 2455 | - |
+feynmf | 0.1% | 2428 | [ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/feynmf/fmfman.pdf)|
+ascci | 0.1% | 2414 | - |
+optidef | 0.1% | 2410 | - |
+webofc | 0.1% | 2401 | - |
+tkz-euclide | 0.1% | 2340 | - |
+version | 0.1% | 2321 | - |
+fixmath | 0.1% | 2318 | - |
+cellspace | 0.1% | 2298 | - |
+minitoc | 0.1% | 2287 | - |
+delarray | 0.1% | 2282 | [ctan](http://mirrors.rit.edu/CTAN/macros/latex/required/tools/delarray.pdf)|
+kotex | 0.1% | 2277 | - |
+simplewick | 0.09% | 2225 | - |
+tikz-qtree | 0.09% | 2192 | - |
+graphbox | 0.09% | 2177 | - |
+arximspdf | 0.09% | 2170 | - |
+silence | 0.09% | 2158 | - |
+cvpr | 0.09% | 2140 | - |
+pstricks-add | 0.09% | 2130 | - |
+savesym | 0.09% | 2099 | - |
+pst-all | 0.09% | 2061 | [ctan (sty)](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/base/latex/pst-all.sty)|
+faktor | 0.09% | 2050 | - |
+appolb | 0.09% | 2037 | - |
+sigma | 0.09% | 2031 | - |
+complexity | 0.08% | 1958 | - |
+romannum | 0.08% | 1942 | - |
+layouts | 0.08% | 1899 | - |
+lipics-v2021 | 0.08% | 1856 | - |
+graphpap | 0.08% | 1854 | - |
+SciPost | 0.08% | 1851 | - |
+threeparttablex | 0.08% | 1823 | - |
+axodraw | 0.08% | 1803 | [ctan](http://ctan.sharelatex.com/tex-archive/graphics/axodraw/axodraw.pdf)|
+tikzscale | 0.08% | 1803 | - |
+contour | 0.08% | 1787 | - |
+tkz-graph | 0.08% | 1783 | - |
+iau | 0.07% | 1757 | - |
+apacite | 0.07% | 1748 | - |
+ws-procs9x6 | 0.07% | 1737 | - |
+bold-extra | 0.07% | 1736 | - |
+vgtc | 0.07% | 1717 | - |
+cas-dc | 0.07% | 1691 | - |
+ieeecolor | 0.07% | 1677 | - |
+iaus | 0.07% | 1665 | - |
+outlines | 0.07% | 1652 | - |
+changebar | 0.07% | 1624 | - |
+Definitions/mdpi | 0.07% | 1621 | - |
+eqnarray | 0.07% | 1610 | - |
+ifacconf | 0.07% | 1562 | - |
+nag | 0.07% | 1546 | - |
+apptools | 0.07% | 1543 | - |
+sig-alternate | 0.06% | 1529 | - |
+mathtext | 0.06% | 1522 | - |
+savetrees | 0.06% | 1518 | - |
+picinpar | 0.06% | 1496 | - |
+nowidow | 0.06% | 1488 | - |
+interact | 0.06% | 1481 | - |
+shuffle | 0.06% | 1434 | - |
+curves | 0.06% | 1424 | - |
+autart | 0.06% | 1419 | - |
+moresize | 0.06% | 1416 | - |
+pasj00 | 0.06% | 1397 | - |
+pgfcalendar | 0.06% | 1381 | - |
+cms-tdr | 0.06% | 1377 | - |
+dutchcal | 0.06% | 1364 | - |
+acro | 0.06% | 1363 | - |
+rawfonts | 0.06% | 1358 | - |
+backref | 0.06% | 1348 | - |
+mathpartir | 0.06% | 1344 | - |
+typearea | 0.06% | 1340 | - |
+hypernat | 0.06% | 1334 | [ctan](http://ctan.mackichan.com/macros/latex/contrib/hypernat/hypernat.pdf)|
+raa | 0.06% | 1331 | - |
+jpsj3 | 0.06% | 1327 | - |
+extarticle | 0.06% | 1321 | - |
+ptptex | 0.06% | 1316 | - |
+beramono | 0.06% | 1305 | - |
+svproc | 0.05% | 1300 | - |
+fontawesome5 | 0.05% | 1288 | - |
+mathcomp | 0.05% | 1287 | - |
+animate | 0.05% | 1287 | - |
+bmvc2k | 0.05% | 1285 | - |
+extsizes | 0.05% | 1273 | - |
+manfnt | 0.05% | 1259 | - |
+hobby.code.tex | 0.05% | 1253 | - |
+autonum | 0.05% | 1235 | - |
+mfirstuc | 0.05% | 1231 | - |
+nature | 0.05% | 1196 | - |
+siamart190516 | 0.05% | 1196 | - |
+tabto | 0.05% | 1190 | - |
+fancyref | 0.05% | 1183 | - |
+extdash | 0.05% | 1168 | - |
+qtree | 0.05% | 1162 | - |
+ltablex.sty | 0.05% | 1159 | - |
+pdfcol | 0.05% | 1144 | - |
+pdfcomment | 0.05% | 1140 | - |
+autobreak | 0.05% | 1139 | - |
+newunicodechar | 0.05% | 1130 | - |
+picture | 0.05% | 1130 | - |
+imakeidx | 0.05% | 1122 | - |
+pstool | 0.05% | 1112 | - |
+bmpsize | 0.05% | 1111 | - |
+esdiff | 0.05% | 1100 | - |
+theoremref | 0.05% | 1098 | - |
+mathscinet | 0.05% | 1089 | - |
+pst-text | 0.05% | 1080 | - |
+kpfonts | 0.05% | 1078 | - |
+cas-sc | 0.05% | 1076 | - |
+pst-tree | 0.05% | 1071 | - |
+perpage | 0.05% | 1070 | - |
+
+### Now supported (numeric stats from 2020)
+
+Name          | Papers |  %    | Link to Docs | Status?
+--------------|--------|:-----:|:------------:|:-------
 xy    | 67386   |  4.13% |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/generic/diagrams/xypic/doc/xyrefer.pdf)|
 psfrag    | 44674   |  2.74% |[ctan](http://mirrors.rit.edu/CTAN/macros/latex/contrib/psfrag/pfgguide.pdf)|
 adjustbox   | 18657    |  1.14% |[ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/adjustbox/adjustbox.pdf)|
 tikz-cd   | 12072    |  0.74% |[ctan](https://ctan.org/pkg/tikz-cd?lang=en)|
-epic    | 10716    |  0.66% |[ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)|
 overpic   | 9040    |  0.55% |[ctan](http://ctan.mackichan.com/macros/latex/contrib/overpic/overpic-readme.pdf)|
 xypic   | 8785    |  0.54% |[ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/generic/diagrams/xypic/doc/xyrefer.pdf)|
-eepic   | 7586    |  0.46% |[ctan](http://get-software.net/macros/latex/contrib/eepic/eepic.pdf)|
 fancybox    | 7579    |  0.46% |[ctan](http://ctan.sharelatex.com/tex-archive/macros/latex/contrib/fancybox/fancybox-doc.pdf)|
-arydshln    | 7576    |  0.46% |-|
-tikzlibraryarrows.meta.code.tex   | 7230    |  0.44% |-|
-xfrac   | 7142    |  0.44% |-|
-mathabx   | 6986    |  0.43% |-|
-diagbox   | 6116    |  0.37% |-|
-mhchem 	  | 6023    |  0.37% |-|
-u 	|	5929 | 0.36% | - |
-tabu 	|	5682 | 0.35% | - |
 hypcap 	|	5650 | 0.35% | [ctan](http://mirror.unl.edu/ctan/macros/latex/contrib/oberdiek/hypcap.pdf)|
-biblatex 	|	5536 | 0.34% | - |
-MnSymbol 	|	5283 | 0.32% | - |
-CJK 	|	5251 | 0.32% | [ctan](http://mirror.unl.edu/ctan/language/chinese/CJK/README)|
-mdframed 	|	5157 | 0.32% | - |
-jpconf 	|	5003 | 0.31% | - |
-datetime 	|	4831 | 0.3% | - |
-floatrow 	|	4763 | 0.29% | - |
-scrartcl 	|	4504 | 0.28% | - |
-tcolorbox 	|	4492 | 0.28% | - |
-tensor 	|	4473 | 0.27% | - |
-fancyvrb 	|	4432 | 0.27% | - |
-breqn 	|	4299 | 0.26% | - |
-pst-plot 	|	4253 | 0.26% | [ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/contrib/pst-plot/doc/pst-plot-doc.pdf)|
-changepage 	|	4150 | 0.25% | - |
-xr 	|	3913 | 0.24% | - |
-dblfloatfix 	|	3850 | 0.24% | - |
-extarrows 	|	3811 | 0.23% | - |
 slashbox 	|	3662 | 0.22% | [ctan (sty)](http://mirrors.ctan.org/macros/latex/contrib/slashbox/slashbox.sty)|
-marginnote 	|	3653 | 0.22% | - |
-hyphenat 	|	3456 | 0.21% | - |
-bbding 	|	3355 | 0.21% | - |
 espcrc2   |	3295 	   |  0.2% |[ctan (hty)](http://ctan.math.washington.edu/tex-archive/support/hypertex/tanmoy/espcrc2.hty)|
-youngtab 	|	3196 | 0.2% | [ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/latex/contrib/youngtab/youngtab.pdf)|
-commath 	|	3130 | 0.19% | - |
-pb-diagram 	|	3115 | 0.19% | [ctan](http://mirrors.ibiblio.org/CTAN/macros/latex/contrib/pb-diagram/pb-manual.pdf)|
-stackengine 	|	3111 | 0.19% | - |
-amsaddr 	|	3072 | 0.19% | - |
-pbox 	|	3054 | 0.19% | - |
-scalerel 	|	3033 | 0.19% | - |
-capt-of 	|	2987 | 0.18% | - |
-pgfplotstable 	|	2953 | 0.18% | - |
-imsart 	|	2917 | 0.18% | - |
-stackrel 	|	2905 | 0.18% | - |
-ctable 	|	2789 | 0.17% | - |
-layout 	|	2776 | 0.17% | [ctan](http://ctan.mirrors.hoobly.com/macros/latex/required/tools/layout.pdf)|
-mdwlist 	|	2758 | 0.17% | - |
-changes 	|	2690 | 0.16% | - |
-eptcs 	|	2689 | 0.16% | - |
-morefloats 	|	2682 | 0.16% | - |
-anysize 	|	2678 | 0.16% | [ctan (deprecated)](http://mirror.unl.edu/ctan/macros/latex/contrib/anysize/anysize.pdf)|
-siamltex 	|	2661 | 0.16% | - |
-filecontents 	|	2573 | 0.16% | - |
 boxedminipage 	|	2571 | 0.16% | [ctan](http://mirror.hmc.edu/ctan/macros/latex/contrib/boxedminipage/boxedminipage.pdf)|
 SIunits 	|	2477 | 0.15% | [ctan](http://mirror.unl.edu/ctan/macros/latex/contrib/SIunits/SIunits.pdf)|
-achemso 	|	2458 | 0.15% | - |
-tocloft 	|	2438 | 0.15% | - |
-blkarray 	|	2428 | 0.15% | - |
-cuted 	|	2417 | 0.15% | - |
-epl2    | 2318 | 0.14% | - |
-bookmark 	|	2317 | 0.14% | - |
-ifsym 	|	2311 | 0.14% | - |
-ot2     | 2304 | 0.14% | - |
-bigstrut 	|	2287 | 0.14% | - |
-diagrams 	|	2262 | 0.14% | [ctan (overview)](http://www.ctan.org/pkg/diagrams)|
-moreverb 	|	2250 | 0.14% | - |
-centernot 	|	2239 | 0.14% | - |
-mdwmath 	|	2138 | 0.13% | - |
-mdwtab 	|	2067 | 0.13% | - |
-tipa 	|	2034 | 0.12% | - |
-nomencl 	|	2022 | 0.12% | - |
-bigints 	|	1968 | 0.12% | - |
-xifthen 	|	1959 | 0.12% | - |
-feynmp 	|	1928 | 0.12% | [ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)|
 subeqnarray 	|	1924 | 0.12% | [ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/subeqnarray/subeqnarray.pdf)|
-pict2e 	|	1917 | 0.12% | - |
-scrextend 	|	1909 | 0.12% | - |
-leftidx 	|	1907 | 0.12% | - |
-abstract 	|	1873 | 0.11% | - |
-doi 	|	1871 | 0.11% | - |
-eso-pic 	|	1869 | 0.11% | - |
-nccmath 	|	1842 | 0.11% | - |
-delarray 	|	1821 | 0.11% | [ctan](http://mirrors.rit.edu/CTAN/macros/latex/required/tools/delarray.pdf)|
-axodraw 	|	1786 | 0.11% | [ctan](http://ctan.sharelatex.com/tex-archive/graphics/axodraw/axodraw.pdf)|
-t3  	|	1784 	 | 0.11% | - |
-ucs 	|	1780 | 0.11% | - |
-nth 	|	1778 | 0.11% | - |
-appolb 	|	1752 | 0.11% | - |
-yhmath 	|	1748 | 0.11% | - |
-mwe 	|	1746 | 0.11% | - |
-esvect 	|	1742 | 0.11% | - |
-spie 	|	1734 | 0.11% | - |
-ws-procs9x6 | 1712 | 0.1 % | - |
-calligra 	|	1708 | 0.1% | - |
-jfm 	|	1696 | 0.1% | - |
-ascci 	|	1689 | 0.1% | - |
-webofc 	|	1679 | 0.1% | - |
-pst-all 	|	1662 | 0.1% | [ctan (sty)](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/base/latex/pst-all.sty)|
-iaus 	|	1660 | 0.1% | - |
-version 	|	1651 | 0.1% | - |
-lettrine 	|	1650 | 0.1% | - |
-eqparbox 	|	1650 | 0.1% | - |
-standalone 	|	1644 | 0.1% | - |
-textgreek 	|	1628 | 0.1% | - |
-\@defaultenc 	|	1604 | 0.1% | - |
-\@defaultencenc 	|	1604 | 0.1% | - |
-pstricks-add 	|	1599 | 0.1% | - |
-sig-alternate 	|	1591 | 0.1% | - |
-environ 	|	1588 | 0.1% | - |
-CJKutf8 |	1587 	 | 0.1% | - |
-mathalfa 	|	1586 | 0.1% | - |
-aliascnt 	|	1584 | 0.1% | - |
-ytableau 	|	1569 | 0.1% | - |
-feynmf 	|	1553 | 0.1% | [ctan](http://ctan.mirrors.hoobly.com/macros/latex/contrib/feynmf/fmfman.pdf)|
-textpos 	|	1533 | 0.09% | - |
-tkz-graph 	|	1520 | 0.09% | - |
-iau 	|	1505 | 0.09% | - |
-titletoc 	|	1472 | 0.09% | - |
-xstring 	|	1460 | 0.09% | - |
-fixme 	|	1434 | 0.09% | - |
-graphpap 	|	1426 | 0.09% | - |
-colonequals 	|	1399 | 0.09% | - |
-bigdelim 	|	1398 | 0.09% | - |
-IEEEtrantools 	|	1397 | 0.09% | - |
-pasj00 | 1392 | 0.09% | - |
-prettyref 	|	1389 | 0.09% | - |
-proof 	|	1342 | 0.08% | - |
-ascmac 	|	1342 | 0.08% | - |
-pinlabel 	|	1333 | 0.08% | - |
-wlscirep 	|	1295 | 0.08% | - |
-ptptex 	|	1292 | 0.08% | - |
-mathdesign 	|	1288 | 0.08% | - |
-arximspdf 	|	1285 | 0.08% | - |
-chngpage 	|	1236 | 0.08% | - |
-upquote 	|	1230 | 0.08% | - |
-fixmath 	|	1228 | 0.08% | - |
-simplewick 	|	1177 | 0.07% | - |
-changebar 	|	1159 | 0.07% | - |
-curves 	|	1157 | 0.07% | - |
-oldgerm 	|	1141 | 0.07% | [hmc](https://mirror.hmc.edu/ctan/macros/latex/contrib/mfnfss/oldgerm.pdf)|
-savesym 	|	1117 | 0.07% | - |
-hypernat 	|	1113 | 0.07% | [ctan](http://ctan.mackichan.com/macros/latex/contrib/hypernat/hypernat.pdf)|
-mciteplus 	|	1105 | 0.07% | - |
-cmap 	|	1104 | 0.07% | - |
-pgffor 	|	1102 | 0.07% | - |
-mathtext 	|	1074 | 0.07% | - |
-multibib 	|	1072 | 0.07% | - |
-breakcites 	|	1072 | 0.07% | - |
-bussproofs 	|	1068 | 0.07% | - |
-cms-tdr 	|	1046 | 0.06% | - |
-tikz-qtree 	|	1041 | 0.06% | - |
-jpsj2 |	1040 	 | 0.06% | - |
-xr-hyper 	|	1018 | 0.06% | - |
-an 	|	1016 | 0.06% | - |
-dirtytalk 	|	1008 | 0.06% | - |
-anyfontsize 	|	1007 | 0.06% | - |
-jpsj3 |	990 | 0.06% | - |
-bibentry 	|	982 | 0.06% | - |
-ws-procs975x65 | 975 | 0.06% | - |
-pst-tree 	|	973 | 0.06% | - |
-sigma 	|	932 | 0.06% | - |
-xpatch 	|	931 | 0.06% | - |
-pst-text 	|	915 | 0.06% | - |
-typearea 	|	914 | 0.06% | - |
-pstcol 	|	909 | 0.06% | - |
-complexity 	|	895 | 0.05% | - |
-setstack 	|	887 | 0.05% | [HAL (sty)](http://hal.archives-ouvertes.fr/docs/00/13/61/28/ANNEX/setstack.sty)|
-nag 	|	881 | 0.05% | - |
-libertine 	|	880 | 0.05% | - |
-raa 	|	878 | 0.05% | - |
-picinpar 	|	873 | 0.05% | - |
-tkz-euclide 	|	862 | 0.05% | - |
-epl 	|	862 | 0.05% | - |
-smfart 	|	833 | 0.05% | - |
-pst-3d 	|	828 | 0.05% | - |
-rawfonts 	|	819 | 0.05% | - |
-nature 	|	819 | 0.05% | - |
-csvsimple 	|	795 | 0.05% | - |
-bezier 	|	792 | 0.05% | - |
-needspace 	|	781 | 0.05% | - |
-l-aa 	|	781 | 0.05% | - |
-mem 	|	780 | 0.05% | - |
-boldline 	|	776 | 0.05% | - |
-twocolumn.sty 	|	775 | 0.05% | - |
-ws-ijmpa 	|	773 | 0.05% | - |
-eqnarray 	|	772 | 0.05% | - |
-mathcomp 	|	767 | 0.05% | - |
-kantlipsum 	|	766 | 0.05% | - |
-texdraw 	|	760 | 0.05% | - |
-fancyref 	|	751 | 0.05% | - |
-sig-alternate-05-2015 | 742 | 0.05% | - |
-aeguill 	|	740 | 0.05% | - |
-young 	|	736 | 0.05% | - |
+
+# Experimental [ar5iv support](https://github.com/dginev/ar5iv-bindings/tree/main/bindings) (numeric stats from 2020)
+Name          | Papers |  %    | Link to Docs |
+--------------|--------|:-----:|:------------:|
+CJK 	|	5251 | 0.32% | [ctan](http://mirror.unl.edu/ctan/language/chinese/CJK/README)|
