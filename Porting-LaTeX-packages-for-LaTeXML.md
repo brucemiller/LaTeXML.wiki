@@ -66,7 +66,7 @@ moreverb | 0.16% | 3840 | - |
 textpos | 0.16% | 3829 | - |
 pict2e | 0.16% | 3802 | - |
 yhmath | 0.16% | 3745 | - |
-anysize | 0.16% | 3725 | [ctan (deprecated)](http://mirror.unl.edu/ctan/macros/latex/contrib/anysize/anysize.pdf)|
+anysize | 0.16% | 3725 | [ctan](https://in.mirrors.cicku.me/ctan/macros/latex/contrib/anysize/anysize.pdf)|
 eptcs | 0.16% | 3716 | - |
 eqparbox | 0.16% | 3715 | - |
 mdwmath | 0.15% | 3592 | - |
@@ -92,7 +92,7 @@ colonequals | 0.12% | 2850 | - |
 mathdesign | 0.12% | 2796 | - |
 epl2 | 0.12% | 2769 | - |
 pgffor | 0.11% | 2711 | - |
-feynmp | 0.11% | 2681 | [ctan](http://mirror.utexas.edu/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)|
+feynmp | 0.11% | 2681 | [ctan](https://3.mirrors.in.sahilister.net/ctan/macros/latex/contrib/feynmp-auto/feynmp-auto.pdf)|
 breakcites | 0.11% | 2677 | - |
 qcircuit | 0.11% | 2617 | - |
 tikz-feynman | 0.11% | 2594 | - |
@@ -131,7 +131,7 @@ lipics-v2021 | 0.08% | 1856 | - |
 graphpap | 0.08% | 1854 | - |
 SciPost | 0.08% | 1851 | - |
 threeparttablex | 0.08% | 1823 | - |
-axodraw | 0.08% | 1803 | [ctan](http://ctan.sharelatex.com/tex-archive/graphics/axodraw/axodraw.pdf)|
+axodraw | 0.08% | 1803 | [ctan](https://mirror.niser.ac.in/ctan/graphics/axodraw/axodraw.pdf)|
 tikzscale | 0.08% | 1803 | - |
 contour | 0.08% | 1787 | - |
 tkz-graph | 0.08% | 1783 | - |
@@ -169,7 +169,7 @@ rawfonts | 0.06% | 1358 | - |
 backref | 0.06% | 1348 | - |
 mathpartir | 0.06% | 1344 | - |
 typearea | 0.06% | 1340 | - |
-hypernat | 0.06% | 1334 | [ctan](http://ctan.mackichan.com/macros/latex/contrib/hypernat/hypernat.pdf)|
+hypernat | 0.06% | 1334 | [ctan](https://3.mirrors.in.sahilister.net/ctan/macros/latex/contrib/hypernat/hypernat.pdf)|
 raa | 0.06% | 1331 | - |
 jpsj3 | 0.06% | 1327 | - |
 extarticle | 0.06% | 1321 | - |
