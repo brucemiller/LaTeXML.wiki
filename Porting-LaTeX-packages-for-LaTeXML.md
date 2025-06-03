@@ -40,7 +40,7 @@ centernot | 0.23% | 5528 | - |
 tocloft | 0.23% | 5506 | - |
 achemso | 0.23% | 5457 | - |
 bigints | 0.22% | 5124 | - |
-youngtab | 0.22% | 5110 | [ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/macros/latex/contrib/youngtab/youngtab.pdf)|
+youngtab | 0.22% | 5110 | [ctan](https://mirror.math.princeton.edu/pub/CTAN/macros/generic/youngtab/youngtab.pdf)|
 bigstrut | 0.21% | 5078 | - |
 textgreek | 0.21% | 4878 | - |
 ctable | 0.2% | 4822 | - |
