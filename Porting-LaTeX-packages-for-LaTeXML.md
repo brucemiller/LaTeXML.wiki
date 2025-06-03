@@ -20,9 +20,9 @@ floatrow | 0.45% | 10782 | - |
 tensor | 0.45% | 10575 | - |
 breqn.sty | 0.43% | 10249 | - |
 MnSymbol | 0.43% | 10113 | - |
-eepic | 0.39% | 9278 |[ctan](http://get-software.net/macros/latex/contrib/eepic/eepic.pdf)|
+eepic | 0.39% | 9278 |[ctan](https://mirror.niser.ac.in/ctan/macros/latex/contrib/eepic/eepic.pdf)|
 extarrows | 0.39% | 9269 | - |
-pst-plot | 0.37% | 8849 | [ctan](http://ftp.math.purdue.edu/mirrors/ctan.org/graphics/pstricks/contrib/pst-plot/doc/pst-plot-doc.pdf)|
+pst-plot | 0.37% | 8849 | [ctan](https://ctan.math.washington.edu/tex-archive/graphics/pstricks/contrib/pst-plot/doc/pst-plot-doc.pdf)|
 datetime | 0.36% | 8585 | - |
 cuted | 0.36% | 8507 | - |
 mciteplus.sty | 0.33% | 7798 | - |
