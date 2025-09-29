@@ -3,7 +3,7 @@ Below's a list of the most commonly missing bindings from arXiv, via [CorTeX](ht
 The percentage is from all arXiv publications currently in CorTeX (~2,42 million, upto 02.2025).
 For a list of **already supported** packages and styles loaded during the arXiv conversion, see the [loaded_file info report](https://corpora.mathweb.org/corpus/arxmliv/tex_to_html/info/loaded_file)
 
-Name          | Papers |  %    | Link to Docs | Status?
+Name          |  %  | Papers | Link to Docs | Status?
 --------------|--------|:-----:|:------------:|:-------
 epic | 1.85% | 43897 | [ctan](http://ctan.math.utah.edu/ctan/tex-archive/macros/latex/contrib/epic/picman.pdf)|
 biblatex | 1.11% | 26410 | [ctan](https://mirrors.rit.edu/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf)|
